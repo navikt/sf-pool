@@ -36,8 +36,8 @@ checksum = "sha256:e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7
 url = "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip"
 
 [[tools."npm:@salesforce/cli"]]
-version = "2.161.9"
-aube = { path = ".mise/locks/npm-salesforce-cli/2.161.9~8ac329a8", digest = "sha256:e6df539bba90b2cfa9f7afb5f0fccde3b498fc6aeed3dfc7ec5989bfff03e09e" }
+version = "2.161.10"
+aube = { path = ".mise/locks/npm-salesforce-cli/2.161.10~8ac329a8", digest = "sha256:f1354f3e2939ce166a7faca0e6ac9a1cde9dfc6110bf1fd41cd6d453fa48ea84" }
 backend = "npm:@salesforce/cli"
 specifiers = ["2"]
 
